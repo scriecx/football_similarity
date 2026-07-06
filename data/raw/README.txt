@@ -1,0 +1,1 @@
+football_stats.csv is the players_data_light-2024_2025.csv file from https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2024-2025?resource=download
